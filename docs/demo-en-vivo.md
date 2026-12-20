@@ -44,52 +44,52 @@ La captura del módulo de **Gestión de Usuarios** fue excluida intencionalmente
 
 Formulario de acceso con correo institucional, contraseña con visibilidad opcional, opción *Recuérdame* y recuperación de contraseña.
 
-![Pantalla de inicio de sesión institucional de SCBP](./images/demo/login_page_1772070626534.png)
+![Pantalla de inicio de sesión institucional de SCBP](/images/demo/login_page_1772070626534.png)
 
 ### 2. Panel de Control (Dashboard)
 
 Resumen ejecutivo con indicadores consolidados de **Total Bienes**, **Valor Patrimonial**, **Asignados** y **En Depósito**, más los gráficos de **Distribución por Departamento** y **Estado Físico** *(cifras correspondientes al conjunto de prueba cargado durante la validación local)*.
 
-![Panel de Control de SCBP con indicadores y gráficos](./images/demo/dashboard_page_1772070659807.png)
+![Panel de Control de SCBP con indicadores y gráficos](/images/demo/dashboard_page_1772070659807.png)
 
 ### 3. Inventario General de Bienes
 
 Consulta estructurada con código interno ordenable, descripción y código **SUDEBIP**, ubicación/responsable, marca, modelo, estatus, valor patrimonial, buscador y exportación a Excel.
 
-![Inventario General de Bienes con catálogo SUDEBIP](./images/demo/assets_list_1772070691445.png)
+![Inventario General de Bienes con catálogo SUDEBIP](/images/demo/assets_list_1772070691445.png)
 
 ### 4. Importación Masiva de Excel
 
 Carga masiva mediante arrastrar y soltar o selector de archivo, con opción para **Forzar Departamento** o detectar automáticamente la ubicación desde la columna `"Ubicación"` del archivo Excel.
 
-![Módulo de Importación Masiva de Bienes desde Excel](./images/demo/import_module_1772070705239.png)
+![Módulo de Importación Masiva de Bienes desde Excel](/images/demo/import_module_1772070705239.png)
 
 ### 5. Verificación y Certificación de Carga
 
 Bandeja de control de calidad previa que permite revisar, editar y certificar bienes importados antes de su integración definitiva al inventario oficial.
 
-![Bandeja de Verificación de Carga de bienes importados](./images/bienes_verificados_exito_1771455682001.png)
+![Bandeja de Verificación de Carga de bienes importados](/images/bienes_verificados_exito_1771455682001.png)
 
 ### 6. Búsqueda extendida en verificación
 
 Mejora de experiencia de usuario que habilita el filtrado simultáneo por código, descripción, serial o ubicación dentro de la bandeja de certificación.
 
-![Verificación de Carga con búsqueda extendida](./images/verificar_bienes_ui_fix_1771457352530.png)
+![Verificación de Carga con búsqueda extendida](/images/verificar_bienes_ui_fix_1771457352530.png)
 
 ### 7. Gestión de Movimientos y Traslados
 
 Registro y gestión de traslados de bienes entre departamentos, salidas o envíos a reparación, con búsqueda rápida por código, serial o descripción.
 
-![Interfaz de Gestión de Movimientos y Traslados](./images/demo/movimientos_interface_1772070770567.png)
+![Interfaz de Gestión de Movimientos y Traslados](/images/demo/movimientos_interface_1772070770567.png)
 
 ### 8. Motor de Actas (Asignación de Bienes)
 
 Flujo guiado para seleccionar bienes certificados y asignar un funcionario responsable previo a la generación del acta legal correspondiente (**B1** o **B2**).
 
-![Módulo Motor de Actas para asignación de bienes](./images/demo/generar_actas_module_1772070782049.png)
+![Módulo Motor de Actas para asignación de bienes](/images/demo/generar_actas_module_1772070782049.png)
 
 ### 9. Acciones del Motor de Actas
 
 Controles inferiores de operación para limpiar selección, **Liberar Custodia** o **Generar Acta B1 (Muebles)** sobre el conjunto seleccionado.
 
-![Acciones de generación de acta B1 y liberación de custodia](./images/demo/generar_actas_actions_list_1772070960815.png)
+![Acciones de generación de acta B1 y liberación de custodia](/images/demo/generar_actas_actions_list_1772070960815.png)

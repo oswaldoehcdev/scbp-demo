@@ -6,7 +6,7 @@ hero:
   text: "Sistema de Control de Bienes Públicos"
   tagline: "Gestión eficiente, verificable y transparente del inventario patrimonial institucional bajo el estándar SUDEBIP."
   image:
-    src: ./images/demo/dashboard_page_1772070659807.png
+    src: /images/demo/dashboard_page_1772070659807.png
     alt: Vista previa del Panel de Control de SCBP
   actions:
     - theme: brand
